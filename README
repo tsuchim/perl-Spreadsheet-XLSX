@@ -1,3 +1,8 @@
+Historical fork of Spreadsheet::XLSX (based on version 0.13). This fork fixed an issue where Excel's Japanese phonetic hints (furigana) appeared in cell text. The official Spreadsheet::XLSX 0.21 release now handles this and exposes the hints separately.
+
+For new installations, use the official CPAN distribution: https://metacpan.org/dist/Spreadsheet-XLSX
+Upstream source: https://github.com/asb-capfan/Spreadsheet-XLSX
+
 Spreadsheet-XLSC version 0.13.1
 ===============================
 
