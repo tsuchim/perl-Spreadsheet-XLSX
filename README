@@ -3,6 +3,16 @@ Historical fork of Spreadsheet::XLSX (based on version 0.13). This fork fixed an
 For new installations, use the official CPAN distribution: https://metacpan.org/dist/Spreadsheet-XLSX
 Upstream source: https://github.com/asb-capfan/Spreadsheet-XLSX
 
+日本語でのご案内
+----------------
+
+このリポジトリは Perl モジュール Spreadsheet::XLSX 0.13 をもとにしたフォークです。Excel で日本語入力したセルを読み込む際、ふりがな（ルビ）がセルの本文に混ざる問題を修正するために公開しました。
+
+公式版 0.21 ではこの問題が解消され、ふりがなは本文とは別に取得できます。新たにインストールする場合や、このフォークから移行する場合は、CPAN の公式版をご利用ください。このフォークは履歴保存のために残します。
+
+CPAN の公式配布先: https://metacpan.org/dist/Spreadsheet-XLSX
+公式ソースコード: https://github.com/asb-capfan/Spreadsheet-XLSX
+
 Spreadsheet-XLSC version 0.13.1
 ===============================
 
